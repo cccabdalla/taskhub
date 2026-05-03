@@ -1,0 +1,8 @@
+{
+    "ticketStatusNotifications": {
+        "TESTING_FAILED": {
+            "title": "DB Scripts Cleanup Required",
+            "message": "The following tickets are already merged into staging. Please remove their DB scripts from dev branch and commit the cleanup."
+        }
+    }
+}
